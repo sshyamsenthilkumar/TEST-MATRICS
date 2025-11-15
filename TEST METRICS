@@ -1,0 +1,72 @@
+                               Test Metrics Assignment
+
+          1, Explain about Test Metrics with examples.
+
+                * Test metrics are quantifiable measurements used to evaluate, track, and improve
+the efficiency, quality, and performance of testing processes. They provide objective data
+for decision-making, help identify areas for improvement, and are used to report progress
+to stakeholders. Common examples include defect density, test coverage.
+
+          two types of test metrics:
+
+                 Key aspects of test metrics
+                      Quantifiable data:
+                          Metrics turn aspects of the testing process into numerical data that can be analyzed and compared over time or against benchmarks.
+                      
+                      Purpose:
+                         Their primary goal is to assess the effectiveness of testing activities, track progress, measure the quality of the product,
+             and guide decision-making.
+           
+                      Scope: 
+                         They are applicable across all stages of the Software Development Life Cycle (SDLC) to ensure a defect-free product.
+                     
+           
+           Common types of test metrics:
+     
+               Test coverage metrics:
+                    Measure how much of the software's code or functionality has been tested.
+
+               Test Coverage:
+                    The percentage of total code that is executed by a test suite.
+
+               Test Execution Coverage:
+                   The percentage of planned test cases that have been executed.
+
+               Test effort metrics:
+                   Focus on the resources, time, and cost associated with testing.
+
+          
+          2, types of metrics:
+
+                 Process Metrics:
+                      A project's characteristics and execution are defined by process metrics. 
+                 These features are critical to the SDLC process's improvement and maintenance (Software Development Life Cycle).
+
+                 Product Metrics:
+                      A product's size, design, performance, quality, and complexity are defined by product metrics. 
+                Developers can improve the quality of their software development by utilizing these features.
+
+                 Project Metrics:
+                       Project Metrics are used to assess a project's overall quality.
+                 It is used to estimate a project's resources and deliverables, as well as to determine costs, productivity, and flaws.
+
+         3,  What is Risk-Based Testing and when will you use that?
+
+                
+                  * Risk-based testing is a software testing method that prioritizes testing efforts based on the potential risk of a feature's failure.
+                  * Instead of treating all tests equally, it focuses limited time and resources on the areas that are most likely to have defects or where failure would have a significant impact on users or the business.
+                  * This approach is especially beneficial for complex projects, tight timelines, or when dealing with high-risk systems.
+
+             will use that:
+                 * Risk assessment:
+                        Risks can be based on factors like the criticality of the business function, frequency of use, or a history of defects.
+
+                 * Prioritization:
+                       Based on the risk assessment, test cases are prioritized. High-risk areas receive more thorough testing, while lower-risk areas may receive less testing.
+ 
+                 * Resource allocation:
+                       Testing resources are strategically allocated to ensure the most critical functions are tested first.
+
+                 * Continuous process:
+                       Risk-based testing is not a one-time activity; the test plan and strategy should be revisited and adjusted as the project progresses and new risks emerge.
+        
